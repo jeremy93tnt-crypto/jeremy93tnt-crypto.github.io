@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>林均澔｜數據與 AI 金融作品集</title>
+<meta name="description" content="東吳大學財務工程與精算數學研究所碩一林均澔的作品集：資料分析、生成式 AI 與金融專題。">
+<meta property="og:title" content="林均澔｜數據與 AI 金融作品集">
+<meta property="og:description" content="用數據和 AI 解決金融問題。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#fde8d3">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23fde8d3'/%3E%3Cpath d='M5 23l7-9 5 5 10-12' fill='none' stroke='%238c4a2a' stroke-width='3.5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
+<style>
+:root{--peach:#fde8d3;--pale:#fff7ee;--brown:#8c4a2a;--rust:#c25a2b;--tan:#e8c3a0;--sand:#eda86f;--grey:#b9aba1;--ink:#2f241e;--soft:#6d5b50;--line:#ecd3bb;--out:cubic-bezier(.23,1,.32,1)}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{background:#fff;color:var(--ink);font:400 16px/1.8 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{line-height:1.35;text-wrap:balance}
+ul,ol{list-style:none;padding:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--rust);outline-offset:3px;border-radius:4px}
+.layout{display:grid;grid-template-columns:max(340px,calc((100vw - 1320px)/2 + 340px)) minmax(0,1fr)}
+aside{background:var(--peach)}
+.side{position:sticky;top:0;width:340px;margin-left:auto;padding:56px 40px 40px}
+.name{font-size:2.7rem;font-weight:900;line-height:1.3;letter-spacing:.04em}
+.role{color:var(--brown);margin-top:6px;line-height:1.6}
+.side h2{font-size:1.1rem;color:var(--brown);margin-top:28px}
+.contact li{display:flex;align-items:center;gap:10px;margin-top:8px}
+.contact svg{flex:none;width:18px;height:18px;fill:var(--ink)}
+.contact a{text-decoration:none;font-size:.95rem;padding:3px 0}
+.skills h3{font-size:.98rem;font-weight:700;margin-top:12px}
+.skills p{font-size:.92rem;line-height:1.7;color:var(--soft)}
+main{padding:56px 72px 72px;max-width:980px}
+h1{font-size:2.7rem;font-weight:900;color:var(--ink)}
+h1 span{display:inline-block;white-space:pre}
+.intro{margin-top:12px;max-width:36em;color:var(--soft)}
+.sec{margin-top:56px}
+.sec>h2{font-size:1.5rem;font-weight:700;color:var(--brown)}
+.work{margin-top:28px}
+.work+.work{margin-top:64px}
+.work h3{font-size:1.5rem;font-weight:700}
+.tag{color:#a8481d;font-weight:500}
+.work>p:not(.tag){margin-top:8px;max-width:43em}
+.panel{background:var(--pale);border-radius:20px;padding:28px 32px;margin-top:20px}
+.panel-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px}
+.panel-top p{font-weight:700}
+.switch{display:flex;background:var(--peach);border-radius:999px;padding:4px}
+.switch button{border:0;background:none;color:var(--ink);font-family:inherit;font-size:.95rem;font-weight:500;line-height:1.5;padding:9px 18px;border-radius:999px;cursor:pointer;transition:background-color 180ms ease,color 180ms ease}
+.switch button[aria-pressed=true]{background:var(--brown);color:#fff}
+.cells{display:grid;grid-auto-flow:column;grid-template-rows:repeat(5,1fr);grid-auto-columns:1fr;gap:6px;margin:22px 0}
+.cells i{aspect-ratio:1;border-radius:22%;transition:background-color 320ms ease}
+.r{background:var(--tan)}.c{background:var(--rust)}.w{background:var(--sand)}.x{background:var(--grey)}
+.legend{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.legend dt{display:flex;align-items:center;gap:8px;font-size:.95rem}
+.legend dt i{width:13px;height:13px;border-radius:4px}
+.legend dd{margin:0;color:var(--soft)}
+.legend b{font-size:2.1rem;font-weight:700;line-height:1.3;color:var(--ink);font-variant-numeric:tabular-nums}
+.btn{display:inline-block;border:0;border-radius:999px;background:var(--brown);color:#fff;font-family:inherit;font-size:1rem;font-weight:700;line-height:1.5;padding:11px 24px;text-decoration:none;cursor:pointer;transition:transform 160ms var(--out),background-color 160ms ease}
+.btn:active{transform:scale(.97)}
+.after{display:flex;align-items:center;gap:12px 20px;margin-top:18px}
+.after .btn{flex:none}
+.after p,.note{font-size:.9rem;color:var(--soft)}
+.note{margin-top:14px;max-width:none!important}
+.demo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.chat{background:#fff;border-radius:16px;padding:20px;display:grid;gap:12px;justify-items:start}
+.chat .you{justify-self:end;background:var(--brown);color:#fff;border-radius:16px 16px 4px 16px;padding:9px 16px}
+.chat .bot{background:var(--peach);border-radius:16px 16px 16px 4px;padding:9px 16px}
+.chat .btn[disabled]{background:var(--line);color:var(--ink);cursor:default;transform:none}
+.done{font-weight:700;min-height:1.8em}
+.gates li{position:relative;padding:0 0 22px 44px}
+.gates li::before{content:"";position:absolute;left:0;top:3px;width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:inset 0 0 0 3px var(--brown);transition:background-color 250ms ease}
+.gates li::after{content:"";position:absolute;left:11px;top:27px;bottom:-3px;width:2px;background:var(--brown)}
+.gates li:last-child{padding-bottom:0}.gates li:last-child::after{display:none}
+.gates .on::before{background:var(--rust)}
+.gates b{display:block;font-size:1.1rem}
+.gates span{display:block;font-size:.93rem;line-height:1.65;color:var(--soft)}
+.people{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:36px;align-items:center}
+.dots{display:grid;grid-template-columns:repeat(20,1fr);gap:5px}
+.dots i{aspect-ratio:1;border-radius:50%;background:var(--grey)}
+.dots .s{background:var(--rust)}.dots .u{background:var(--tan)}
+.people dl{display:grid;gap:10px}
+.people dt{display:flex;gap:8px;align-items:baseline;font-size:.93rem;color:var(--soft)}
+.people dt::before{content:"";flex:none;width:12px;height:12px;border-radius:50%;background:var(--grey)}
+.people .s dt::before{background:var(--rust)}.people .u dt::before{background:var(--tan)}
+.people dd{margin:0 0 0 20px;font-size:1.6rem;font-weight:700;line-height:1.3}
+.line{list-style:none;margin-top:20px}
+.line li{display:grid;grid-template-columns:86px minmax(0,1fr);position:relative}
+.line time{color:var(--brown);font-weight:500;font-size:.95rem;line-height:1.9}
+.line li>div{border-left:2px solid var(--line);padding:0 0 26px 26px;position:relative}
+.line li>div::before{content:"";position:absolute;left:-7px;top:9px;width:12px;height:12px;border-radius:50%;background:var(--rust)}
+.line li:last-child>div{padding-bottom:0}
+.line b{display:block;font-weight:700}
+.line span{color:var(--soft)}
+.vix{display:block;width:100%;height:120px;margin-top:14px}
+.vix path{fill:none;stroke:var(--rust);stroke-width:1.6;stroke-linejoin:round}
+.vix line{stroke:var(--brown);stroke-width:1.5;stroke-dasharray:5 4}
+.years{display:flex;justify-content:space-between;font-size:.85rem;color:var(--soft)}
+@media(hover:hover) and (pointer:fine){.btn:not([disabled]):hover{background:#6f3719}.contact a:hover{text-decoration:underline;text-underline-offset:.25em}}
+@media(max-height:830px) and (min-width:861px){.side{position:static}}
+@media(max-width:1100px){.layout{grid-template-columns:290px minmax(0,1fr)}.side{width:290px;padding:40px 26px}main{padding:44px 36px 56px}.demo,.people{grid-template-columns:minmax(0,1fr);gap:24px}h1{font-size:2.2rem}}
+@media(max-width:860px){
+ .layout{display:flex;flex-direction:column}aside,.side{display:contents}
+ .who{background:var(--peach);padding:36px 20px 28px}.who h2{display:none}
+ .contact{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:12px}.contact li{margin:0}.contact a{padding:10px 0}
+ .skills{order:3;background:var(--peach);padding:36px 20px 44px}.skills h2{margin-top:0;font-size:1.5rem;color:var(--brown)}
+ main{padding:36px 20px 52px;max-width:none;width:100%}
+ h1{font-size:clamp(1.8rem,8.6vw,2.6rem)}
+ .panel{padding:20px 18px}.switch{width:100%}.switch button{flex:1;padding:10px 6px}
+ .legend{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .after{flex-direction:column;align-items:stretch}.after .btn{text-align:center}
+ .line li{grid-template-columns:70px minmax(0,1fr)}.line li>div{padding-left:20px}
+}
+@media(max-width:560px){.cells{grid-auto-flow:row;grid-template-rows:none;grid-template-columns:repeat(10,1fr);gap:5px}.dots{grid-template-columns:repeat(10,1fr)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="layout">
+<aside><div class="side">
+<div class="who">
+<p class="name">林均澔</p>
+<p class="role">東吳財務工程與精算數學研究所 碩一</p>
+<h2>聯絡方式</h2>
+<ul class="contact">
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v.6l-10 6.2L2 6.600V6a1 1 0 0 1 1-1Zm-1 4v9a1 1 0 0 0 1 1h18a1 1 0 0 0 1-1V9l-10 6.200Z"/></svg><a href="mailto:jeremy93tnt@gmail.com">jeremy93tnt@gmail.com</a></li>
+<li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg><a href="https://github.com/jeremy93tnt-crypto">GitHub</a></li>
+</ul>
+</div>
+<div class="skills">
+<h2>技能</h2>
+<h3>程式與資料</h3><p>Python（pandas、NumPy、statsmodels）、SQL（SQLite、SQLAlchemy）、Excel VBA、Power BI</p>
+<h3>統計與模型</h3><p>迴歸分析、Logit／Probit、蒙地卡羅模擬、OLS／MLE 估計、XGBoost</p>
+<h3>AI 應用</h3><p>生成式 AI、RAG 檢索架構與 LangGraph 流程設計（競賽提案）、Claude Code</p>
+<h3>語言</h3><p>中文（母語）、英文（TOEIC 745）</p>
+</div>
+</div></aside>
+<main>
+<h1><span>用數據和 AI </span><span>解決金融問題</span></h1>
+<p class="intro">我用 Python 和 SQL 找出問題，再做成能直接操作的 Demo。</p>
+<section class="sec"><h2>精選作品</h2>
+<article class="work"><h3>工廠更忙，貨卻變少了</h3>
+<p class="tag">Flow 順流計畫，AI 企業創新實戰營 2026 第三名</p>
+<p>我分析 12 個月產銷資料，發現排程以為換線只要 52 小時，實際用掉 133 小時。改用實際時間排程後，試算每月出貨可多 8.5～12%，不加人也不增加加班。</p>
+<div class="panel" data-flow>
+<div class="panel-top">
+<p>四條產線一個月的 1,003 小時</p>
+<div class="switch" role="group" aria-label="切換排程方式"><button type="button" aria-pressed="true" data-s="a">現況</button><button type="button" aria-pressed="false" data-s="b">Flow 排程</button></div>
+</div>
+<div class="cells" aria-hidden="true"><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="r" data-b="r" class="r"></i><i data-a="c" data-b="r" class="c"></i><i data-a="c" data-b="r" class="c"></i><i data-a="c" data-b="r" class="c"></i><i data-a="c" data-b="r" class="c"></i><i data-a="c" data-b="r" class="c"></i><i data-a="c" data-b="r" class="c"></i><i data-a="c" data-b="r" class="c"></i><i data-a="c" data-b="r" class="c"></i><i data-a="c" data-b="c" class="c"></i><i data-a="c" data-b="c" class="c"></i><i data-a="c" data-b="c" class="c"></i><i data-a="c" data-b="c" class="c"></i><i data-a="c" data-b="c" class="c"></i><i data-a="w" data-b="c" class="w"></i><i data-a="w" data-b="c" class="w"></i><i data-a="w" data-b="c" class="w"></i><i data-a="w" data-b="w" class="w"></i><i data-a="w" data-b="w" class="w"></i><i data-a="w" data-b="w" class="w"></i><i data-a="x" data-b="x" class="x"></i><i data-a="x" data-b="x" class="x"></i><i data-a="x" data-b="x" class="x"></i><i data-a="x" data-b="x" class="x"></i><i data-a="x" data-b="x" class="x"></i></div>
+<dl class="legend" aria-live="polite">
+<div><dt><i class="r"></i>正常生產</dt><dd><b data-a="760" data-b="839">760</b> 小時</dd></div>
+<div><dt><i class="c"></i>換線停機</dt><dd><b data-a="133" data-b="83">133</b> 小時</dd></div>
+<div><dt><i class="w"></i>等料停機</dt><dd><b data-a="62" data-b="33">62</b> 小時</dd></div>
+<div><dt><i class="x"></i>拋料與故障</dt><dd><b data-a="48" data-b="48">48</b> 小時</dd></div>
+</dl>
+</div>
+<div class="after"><a class="btn" href="https://jeremy93tnt-crypto.github.io/AI-2026-k12-flow-demo/">操作完整 Demo</a>
+<p>員工編號和密碼都輸入 0000。這是競賽模擬個案，公司為虛構，Flow 的數字是試算中位數。</p></div>
+</article>
+<article class="work"><h3>AI 可以建議，不能自己動錢</h3>
+<p class="tag">RAGer 受控式 AI 金融助理，中國信託 × 八校金融科技創新提案競賽，決賽優秀作品獎</p>
+<p>6 人團隊的提案，我負責提案發想、RAG 知識庫檢索架構規劃和決賽簡報。資金操作要先過使用者授權，再過銀行風控。作品為提案階段，沒有上線。</p>
+<div class="panel demo" data-rager>
+<div class="chat">
+<p class="you">最近花太多了，怎麼辦？</p>
+<p class="bot">這個月有一筆大額消費。要從活存轉 1,000 元到你的投資子帳戶嗎？</p>
+<button type="button" class="btn" data-ok>確認執行</button>
+<p class="done" role="status"></p>
+</div>
+<ol class="gates">
+<li class="on"><b>AI 建議</b><span>用 RAG 找相關知識，用 Text-to-SQL 查帳戶的精確數字</span></li>
+<li><b>使用者授權</b><span>本人按下確認，才會往下走</span></li>
+<li><b>銀行風控</b><span>檢查額度與異常，通過才執行</span></li>
+</ol></div></article><article class="work"><h3>生成式 AI 與行為財務研究</h3><p class="tag">永豐銀行前瞻金融研究競賽，2026/10 起</p><p>團隊參賽中。評審結束前不公開研究內容，之後會補上成果。</p></article></section>
+<section class="sec"><h2>其他專題</h2>
+<article class="work"><h3>VIX 飆高後，約 25 個交易日會回來一半</h3>
+<p class="tag">「金融數學」期末報告</p>
+<p>我用 CIR 模型估計 2006 到 2025 年的每日 VIX，並比較 OLS 和 MLE 兩種方法。虛線是模型估計的長期平均 19.5。</p>
+<svg class="vix" viewBox="0 0 960 120" preserveAspectRatio="none" role="img" aria-label="2006 到 2025 年 VIX 走勢，2008 年與 2020 年出現高峰"><path d="M0.0 103.2L1.9 99.4L3.8 100.8L5.7 102.5L7.6 102.0L9.6 102.9L11.5 101.6L13.4 102.2L15.3 102.3L17.2 94.2L19.1 93.7L21.0 86.4L22.9 96.8L24.9 93.7L26.8 98.5L28.7 98.5L30.6 102.2L32.5 100.4L34.4 102.2L36.3 103.1L38.2 104.0L40.2 103.8L42.1 102.6L44.0 102.1L45.9 104.0L47.8 102.9L49.7 103.8L51.6 103.6L53.5 94.2L55.5 92.3L57.4 96.3L59.3 98.6L61.2 101.4L63.1 99.9L65.0 100.1L66.9 95.9L68.8 96.5L70.8 93.3L72.7 95.2L74.6 84.5L76.5 76.5L78.4 82.9L80.3 81.3L82.2 91.1L84.1 91.7L86.1 87.6L88.0 76.1L89.9 79.2L91.8 86.2L93.7 85.4L95.6 84.1L97.5 76.2L99.4 79.1L101.4 82.8L103.3 78.5L105.2 74.5L107.1 83.5L109.0 86.4L110.9 90.6L112.8 92.6L114.7 90.6L116.7 85.9L118.6 83.4L120.5 79.7L122.4 85.8L124.3 86.8L126.2 90.0L128.1 75.2L130.0 54.0L132.0 21.2L133.9 7.0L135.8 21.2L137.7 5.8L139.6 23.3L141.5 39.9L143.4 57.6L145.3 40.0L147.3 55.5L149.2 45.7L151.1 45.7L153.0 55.2L154.9 55.7L156.8 63.0L158.7 65.9L160.6 72.5L162.5 73.9L164.5 73.9L166.4 76.0L168.3 75.8L170.2 83.8L172.1 83.3L174.0 80.6L175.9 78.8L177.8 83.8L179.8 79.5L181.7 87.5L183.6 76.7L185.5 85.8L187.4 85.1L189.3 86.6L191.2 89.4L193.1 88.6L195.1 81.4L197.0 82.6L198.9 89.8L200.8 93.8L202.7 94.0L204.6 94.1L206.5 87.8L208.4 62.2L210.4 55.4L212.3 68.4L214.2 71.8L216.1 71.2L218.0 82.9L219.9 84.2L221.8 81.2L223.7 81.4L225.7 86.3L227.6 86.5L229.5 90.8L231.4 89.2L233.3 88.1L235.2 86.8L237.1 94.6L239.0 94.9L241.0 95.2L242.9 91.7L244.8 95.6L246.7 88.8L248.6 78.5L250.5 82.8L252.4 94.8L254.3 96.1L256.3 94.0L258.2 94.2L260.1 93.4L262.0 87.9L263.9 91.0L265.8 90.4L267.7 52.2L269.6 59.2L271.6 63.9L273.5 65.5L275.4 55.8L277.3 66.6L279.2 70.9L281.1 69.0L283.0 71.3L284.9 76.8L286.9 84.6L288.8 87.0L290.7 88.7L292.6 90.6L294.5 90.2L296.4 90.5L298.3 98.0L300.2 91.2L302.2 92.4L304.1 91.7L306.0 84.6L307.9 82.4L309.8 85.7L311.7 91.2L313.6 93.6L315.5 91.1L317.5 97.4L319.4 94.8L321.3 94.6L323.2 96.3L325.1 96.9L327.0 93.4L328.9 93.1L330.8 94.6L332.7 95.8L334.7 87.9L336.6 94.6L338.5 100.8L340.4 99.3L342.3 93.2L344.2 98.1L346.1 99.7L348.0 99.9L350.0 95.2L351.9 99.5L353.8 100.1L355.7 95.3L357.6 91.1L359.5 91.6L361.4 99.6L363.3 101.0L365.3 98.7L367.2 96.0L369.1 97.6L371.0 96.6L372.9 91.3L374.8 99.2L376.7 100.4L378.6 101.1L380.6 98.2L382.5 97.1L384.4 99.9L386.3 94.4L388.2 89.7L390.1 98.1L392.0 97.4L393.9 94.8L395.9 98.0L397.8 96.0L399.7 100.2L401.6 101.0L403.5 102.9L405.4 102.1L407.3 102.9L409.2 99.5L411.2 96.0L413.1 96.2L415.0 102.6L416.9 100.1L418.8 97.4L420.7 85.2L422.6 84.3L424.5 98.6L426.5 100.2L428.4 98.3L430.3 86.7L432.2 90.2L434.1 88.4L436.0 90.4L437.9 93.8L439.8 98.5L441.8 96.2L443.7 97.7L445.6 100.3L447.5 99.5L449.4 98.6L451.3 99.9L453.2 98.3L455.1 93.4L457.1 91.8L459.0 98.0L460.9 100.6L462.8 62.5L464.7 75.7L466.6 85.8L468.5 81.0L470.4 94.5L472.4 98.1L474.3 91.7L476.2 94.4L478.1 85.6L480.0 90.8L481.9 81.0L483.8 85.9L485.7 80.3L487.6 90.4L489.6 93.6L491.5 98.5L493.4 97.0L495.3 97.8L497.2 97.3L499.1 96.9L501.0 90.4L502.9 83.6L504.9 96.5L506.8 101.6L508.7 101.1L510.6 101.0L512.5 100.7L514.4 94.4L516.3 99.5L518.2 96.4L520.2 88.8L522.1 88.2L524.0 100.1L525.9 101.4L527.8 100.2L529.7 102.4L531.6 102.0L533.5 103.1L535.5 101.8L537.4 102.6L539.3 101.5L541.2 97.5L543.1 98.9L545.0 104.9L546.9 98.0L548.8 103.8L550.8 104.6L552.7 102.3L554.6 105.5L556.5 104.5L558.4 97.4L560.3 102.7L562.2 102.9L564.1 105.6L566.1 105.4L568.0 104.0L569.9 101.5L571.8 103.4L573.7 103.5L575.6 104.4L577.5 103.5L579.4 99.1L581.4 67.3L583.3 90.9L585.2 88.3L587.1 84.9L589.0 86.7L590.9 94.6L592.8 97.5L594.7 99.3L596.7 96.0L598.6 99.3L600.5 94.7L602.4 100.8L604.3 99.9L606.2 99.1L608.1 100.9L610.0 99.0L612.0 101.8L613.9 84.7L615.8 84.4L617.7 90.0L619.6 88.3L621.5 87.2L623.4 69.1L625.3 84.1L627.3 90.6L629.2 95.1L631.1 97.1L633.0 96.6L634.9 96.7L636.8 99.6L638.7 101.3L640.6 92.6L642.5 91.0L644.5 93.4L646.4 97.4L648.3 97.0L650.2 99.6L652.1 85.3L654.0 88.8L655.9 91.3L657.8 95.5L659.8 93.8L661.7 91.0L663.6 99.6L665.5 101.3L667.4 101.5L669.3 97.5L671.2 100.3L673.1 99.1L675.1 94.3L677.0 93.4L678.9 80.7L680.8 43.1L682.7 3.3L684.6 27.5L686.5 55.9L688.4 61.6L690.4 70.2L692.3 78.3L694.2 62.4L696.1 70.4L698.0 74.6L699.9 83.2L701.8 85.7L703.7 85.5L705.7 72.6L707.6 79.7L709.5 78.4L711.4 74.2L713.3 63.1L715.2 84.2L717.1 89.4L719.0 84.5L721.0 81.9L722.9 85.6L724.8 67.5L726.7 86.9L728.6 79.2L730.5 86.1L732.4 90.1L734.3 93.6L736.3 92.5L738.2 81.0L740.1 88.7L742.0 94.4L743.9 90.8L745.8 93.2L747.7 88.2L749.6 92.5L751.6 89.4L753.5 90.4L755.4 83.7L757.3 87.2L759.2 91.8L761.1 96.0L763.0 93.6L764.9 76.1L766.9 87.7L768.8 90.3L770.7 86.3L772.6 74.9L774.5 80.0L776.4 73.0L778.3 68.5L780.2 86.3L782.2 85.6L784.1 72.7L786.0 70.9L787.9 76.3L789.8 72.0L791.7 73.5L793.6 79.5L795.5 82.7L797.5 86.2L799.4 86.0L801.3 82.0L803.2 80.5L805.1 74.0L807.0 72.5L808.9 77.9L810.8 83.2L812.7 87.4L814.7 84.7L816.6 87.7L818.5 88.3L820.4 91.0L822.3 90.8L824.2 87.7L826.1 82.6L828.0 84.0L830.0 93.0L831.9 93.4L833.8 91.6L835.7 91.7L837.6 94.7L839.5 99.4L841.4 98.2L843.3 100.2L845.3 95.9L847.2 94.7L849.1 95.7L851.0 95.2L852.9 92.1L854.8 89.8L856.7 89.4L858.6 98.4L860.6 100.5L862.5 101.5L864.4 100.7L866.3 99.1L868.2 99.7L870.1 97.6L872.0 98.2L873.9 98.5L875.9 99.7L877.8 95.6L879.7 92.9L881.6 97.9L883.5 100.8L885.4 99.6L887.3 101.2L889.2 101.9L891.2 94.5L893.1 65.5L895.0 86.4L896.9 89.9L898.8 88.4L900.7 91.1L902.6 88.0L904.5 87.3L906.5 89.0L908.4 95.8L910.3 100.0L912.2 81.0L914.1 92.4L916.0 94.7L917.9 93.7L919.8 90.2L921.8 80.7L923.7 89.4L925.6 46.1L927.5 72.3L929.4 85.0L931.3 88.5L933.2 92.7L935.1 89.5L937.1 94.9L939.0 95.5L940.9 91.2L942.8 96.6L944.7 95.8L946.6 96.9L948.5 96.4L950.4 84.3L952.4 93.7L954.3 91.8L956.2 82.7L958.1 96.1L960.0 95.1" vector-effect="non-scaling-stroke"/><line x1="0" x2="960" y1="92.5" y2="92.5" vector-effect="non-scaling-stroke"/></svg>
+<div class="years"><span>2006</span><span>2025</span></div></article>
+<article class="work"><h3>台股股價資料庫</h3>
+<p class="tag">「金融大數據」課堂專題，2026/10</p>
+<p>用 Python 透過 yfinance 抓取台股和台積電股價，存進 SQLite，並寫查詢、更新和索引。</p></article></section>
+<section class="sec"><h2>工作經歷</h2><ol class="line">
+<li><time>2026/09<br>至今</time><div><b>課務與行政協助</b><span>東吳大學財務工程與精算數學系</span></div></li>
+<li><time>2022/06<br>2024/02</time><div><b>訓練員、值班經理（兼職）</b><span>富利餐飲。帶新人、排班調度人力，在尖峰時段處理顧客問題和突發狀況。</span></div></li>
+</ol></section>
+<section class="sec"><h2>學歷</h2><ol class="line">
+<li><time>2026/09<br>至今</time><div><b>東吳大學財務工程與精算數學研究所</b><span>碩士班</span></div></li>
+<li><time>2022/09<br>2026/06</time><div><b>東吳大學財務工程與精算數學系</b><span>學士</span></div></li>
+</ol></section>
+<section class="sec"><h2>證照與研習</h2><ol class="line">
+<li><time>2026/08</time><div><b>jamovi 量化研究與統計分析微學位</b><span>ACUCA，45 小時</span></div></li>
+<li><time>2026/01</time><div><b>ESG 永續投資與綠色金融創新研習</b><span>證基會，48 小時</span></div></li>
+<li><time>2024/07</time><div><b>期貨商業務員專業科目測驗合格</b></div></li>
+</ol></section>
+</main>
+</div>
+<script>
+(function(){
+  var calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // Flow：切換現況與 Flow 排程
+  var f=document.querySelector('[data-flow]'),btns=f.querySelectorAll('[data-s]'),touched=false;
+  function show(s){
+    btns.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.s===s)});
+    f.querySelectorAll('.cells i').forEach(function(c,i){
+      c.style.transitionDelay=calm?'0ms':Math.max(0,i-72)*14+'ms';c.className=c.dataset[s]});
+    f.querySelectorAll('.legend b').forEach(function(b){b.textContent=b.dataset[s]});
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){touched=true;show(b.dataset.s)})});
+  if(!calm&&'IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(e){
+      if(!e[0].isIntersecting)return;io.disconnect();
+      setTimeout(function(){if(!touched)show('b')},1600);
+    },{threshold:.7});io.observe(f);
+  }
+  // RAGer：按下確認，才會走到下一關
+  var r=document.querySelector('[data-rager]'),ok=r.querySelector('[data-ok]'),g=r.querySelectorAll('.gates li'),d=r.querySelector('.done');
+  ok.addEventListener('click',function(){
+    ok.disabled=true;ok.textContent='已授權';g[1].classList.add('on');d.textContent='銀行風控檢查中';
+    setTimeout(function(){g[2].classList.add('on');d.textContent='風控通過，完成轉帳（示意）'},calm?0:900);
+  });
+})();
+</script>
+</body>
+</html>
