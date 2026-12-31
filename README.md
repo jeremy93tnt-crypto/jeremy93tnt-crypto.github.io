@@ -10,6 +10,7 @@
 | 作品 | 直接看 | GitHub |
 |---|---|---|
 | Flow 順流計畫 | [操作 Demo](https://jeremy93tnt-crypto.github.io/AI-2026-k12-flow-demo/) | [提案過程](https://github.com/jeremy93tnt-crypto/AI-2026-k12-flow-demo) |
+| VIX 互動介面 | [拉參數看模擬](https://jeremy93tnt-crypto.github.io/vix-demo/) | [原始檔](https://github.com/jeremy93tnt-crypto/jeremy93tnt-crypto.github.io/tree/main/vix-demo) |
 | 台股 AI 供應鏈中文查詢 | [問答展示](https://jeremy93tnt-crypto.github.io/ai-supply-chain-text-to-sql/demo.html)、[完整報告](https://jeremy93tnt-crypto.github.io/ai-supply-chain-text-to-sql/) | [專案說明](https://github.com/jeremy93tnt-crypto/ai-supply-chain-text-to-sql) |
 | 台股股價資料庫 | [專案介紹](https://jeremy93tnt-crypto.github.io/tw-stock-sqlite/) | [程式碼](https://github.com/jeremy93tnt-crypto/tw-stock-sqlite) |
 
@@ -33,11 +34,11 @@
 
 ## VIX 飆高後，約 25 個交易日會回來一半
 
-「金融數學」期末報告
+「金融數學」期末報告，[操作互動介面](https://jeremy93tnt-crypto.github.io/vix-demo/)
 
 用 CIR 模型估計 2006 到 2025 年的每日 VIX，並比較 OLS 和 MLE 兩種方法。虛線是模型估計的長期平均 19.5。
 
-<img src="assets/vix.png" width="100%" alt="2006 到 2025 年 VIX 走勢，2008 年與 2020 年出現高峰">
+<a href="https://jeremy93tnt-crypto.github.io/vix-demo/"><img src="assets/vix.png" width="100%" alt="2006 到 2025 年 VIX 走勢，2008 年與 2020 年出現高峰"></a>
 
 ## 台股股價資料庫
 
