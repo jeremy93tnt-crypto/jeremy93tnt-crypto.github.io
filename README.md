@@ -5,6 +5,14 @@
 <a href="https://jeremy93tnt-crypto.github.io/"><img src="assets/btn-site.png" height="44" alt="打開作品集"></a>&nbsp;
 <a href="https://jeremy93tnt-crypto.github.io/AI-2026-k12-flow-demo/"><img src="assets/btn-demo.png" height="44" alt="操作 Flow Demo"></a>
 
+## 作品連結
+
+| 作品 | 直接看 | GitHub |
+|---|---|---|
+| Flow 順流計畫 | [操作 Demo](https://jeremy93tnt-crypto.github.io/AI-2026-k12-flow-demo/) | [提案過程](https://github.com/jeremy93tnt-crypto/AI-2026-k12-flow-demo) |
+| 台股 AI 供應鏈中文查詢 | [問答展示](https://jeremy93tnt-crypto.github.io/ai-supply-chain-text-to-sql/demo.html)、[完整報告](https://jeremy93tnt-crypto.github.io/ai-supply-chain-text-to-sql/) | [專案說明](https://github.com/jeremy93tnt-crypto/ai-supply-chain-text-to-sql) |
+| 台股股價資料庫 | [專案介紹](https://jeremy93tnt-crypto.github.io/tw-stock-sqlite/) | [程式碼](https://github.com/jeremy93tnt-crypto/tw-stock-sqlite) |
+
 ## 工廠更忙，貨卻變少了
 
 **Flow 順流計畫**，AI 企業創新實戰營 2026 第三名
@@ -33,12 +41,14 @@
 
 ## 台股股價資料庫
 
-「金融大數據」課堂專題，[看程式碼](https://github.com/jeremy93tnt-crypto/tw-stock-sqlite)
+「金融大數據」課堂專題，[看專案介紹](https://jeremy93tnt-crypto.github.io/tw-stock-sqlite/)或[程式碼](https://github.com/jeremy93tnt-crypto/tw-stock-sqlite)
 
 用 Python 透過 yfinance 抓取台股和台積電股價，存進 SQLite，並寫查詢、更新和索引。
 
-<img src="assets/stock-db.png" width="100%" alt="資料庫的兩張表：tickers 和 daily_prices，用 ticker 關聯">
+<a href="https://jeremy93tnt-crypto.github.io/tw-stock-sqlite/"><img src="assets/stock-db.png" width="100%" alt="資料庫的兩張表：tickers 和 daily_prices，用 ticker 關聯"></a>
 
 ## 聯絡
 
-jeremy93tnt@gmail.com
+Email：jeremy93tnt@gmail.com
+
+GitHub：[jeremy93tnt-crypto](https://github.com/jeremy93tnt-crypto)
